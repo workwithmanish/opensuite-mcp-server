@@ -1,0 +1,19 @@
+﻿name: Source Validation
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate source
+        run: |
+          test -f LICENSE
+          test -f NOTICE.md
+          test -f START-HERE.md
+          test -f AGENTS.md
+          test -f docs/HOST-LICENSING.md
+          test -f third-party/mcp-proxy/LICENSE
+          cmp LICENSE upstream/LICENSE
+          if git ls-files | grep -Ei '\.(jar|exe|dll|pem|pfx)$'; then
+            exit 1
+          fi
