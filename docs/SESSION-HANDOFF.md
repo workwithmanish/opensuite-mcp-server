@@ -73,3 +73,24 @@ Next action: final source and licensing review,
 then prepare GitHub publication.
 
 No further environment setup is currently required.
+
+## Latest recovery handoff - 2026-12-05
+
+The corrected public source worktree successfully reproduced the
+original stable v1.0.0 artifact byte-for-byte.
+
+Do not rebuild repeatedly without a source or environment change.
+Do not replace the original stable artifact.
+
+Next actions:
+1. Review the logger resource and Git attribute changes.
+2. Review the recovery and AI development documentation.
+3. Publish approved source and documentation changes.
+4. Preserve private Git bundles and raw historical logs locally.
+5. Resume feature development only from a documented checkpoint.
+
+Mandatory AI session instructions:
+docs/MASTER-DEVELOPMENT-PROMPT.md
+
+Verified recovery evidence:
+docs/SOURCE-RECOVERY.md

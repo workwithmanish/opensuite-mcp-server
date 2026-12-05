@@ -15,3 +15,10 @@ Initial stable native Open Suite MCP release.
 - Windows runtime smoke test passed.
 
 See docs/KNOWN-LIMITATIONS.md.
+
+## 2026-12-05 - Recovery verification
+
+- Verified source recovery and exact stable binary reproducibility.
+- Documented historical build failures and successful resolutions.
+- Established mandatory per-session AI documentation requirements.
+- Recorded recovery limitations and verification boundaries.

@@ -25,7 +25,8 @@ local.properties
 *.har
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
-!src/main/resources/mcp-proxy-all.jar
 !upstream/**/gradle-wrapper.jar
 .DS_Store
 Thumbs.db
+
+/src/main/resources/mcp-proxy-all.jar

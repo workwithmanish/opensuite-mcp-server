@@ -53,3 +53,14 @@ This is an incoming MCP server, not an MCP scanner.
 
 Do not rely on old chat conversations as the source of truth.
 The repository and verified test evidence are authoritative.
+
+## Mandatory AI development policy
+
+Every AI coding agent must read and follow
+[Master Development Instructions](docs/MASTER-DEVELOPMENT-PROMPT.md).
+
+Documentation updates are mandatory after every development session,
+including unsuccessful and incomplete sessions.
+
+Verified source recovery:
+[Source Recovery](docs/SOURCE-RECOVERY.md).

@@ -77,3 +77,23 @@ GitHub will host public source and verified releases
 after distribution requirements are resolved.
 
 Kali remains useful for testing and backup.
+
+## 2026-12-05 - Source recovery and reproducibility
+
+- Published a source-only public repository.
+- Preserved the original stable release and private Git history.
+- Verified a fresh GitHub clone without precompiled JARs.
+- Compiled the proxy and native extension independently.
+- Compared archive entries using case-sensitive names and SHA256.
+- Verified all 82 native implementation classes were identical.
+- Isolated the sole proxy resource difference to simplelogger.properties.
+- Restored exact logger configuration bytes and protected them with
+  Git attributes.
+- Corrected the generated binary ignore policy.
+- Rebuilt the proxy and main extension successfully.
+- Verified all 8304 proxy and 10967 main archive entries matched.
+- Verified the complete extension SHA256 matched the stable release.
+- Completed basic tracked filename and known secret-pattern screening.
+- Established mandatory documentation requirements for every AI session.
+
+The original stable artifact was not modified.

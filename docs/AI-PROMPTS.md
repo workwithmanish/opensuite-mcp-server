@@ -58,3 +58,8 @@ issues and recommended next action.
 Update other documentation affected by the changes.
 
 Do not record secrets or private traffic.
+
+## Permanent master development prompt
+
+Use MASTER-DEVELOPMENT-PROMPT.md as the mandatory instruction set
+for every new AI coding session.

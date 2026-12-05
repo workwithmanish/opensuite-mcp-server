@@ -75,3 +75,24 @@ Build the proxy before building the main extension.
 The public snapshot has not been independently build-tested.
 Binary redistribution review remains pending.
 See docs/HOST-LICENSING.md.
+
+## 2026-12-05 - Verified recovery checkpoint
+
+Stable version 1.0.0 remains unchanged.
+
+- GitHub source recovery: PASS
+- Proxy source compilation: PASS
+- Main source compilation: PASS
+- All 82 implementation classes identical: PASS
+- All proxy archive entries identical: PASS
+- All main archive entries identical: PASS
+- Complete binary reproducibility: PASS
+- Basic sensitive filename screening: PASS
+- Known secret-pattern screening: PASS
+
+See docs/SOURCE-RECOVERY.md for the verification record.
+See docs/MASTER-DEVELOPMENT-PROMPT.md for mandatory AI session rules.
+
+The corrected source changes require review and publication.
+Uncached-machine recovery and comprehensive security auditing remain
+outside the completed verification scope.

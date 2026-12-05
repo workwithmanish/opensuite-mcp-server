@@ -143,3 +143,96 @@ The main project remains on Java 25.
 
 Do not repeat this environment troubleshooting
 unless the same problem actually reappears.
+
+## Historical build and recovery failures
+
+### Gradle wrapper download timeout on Windows
+
+Symptoms:
+- TCP connectivity checks succeeded.
+- Java wrapper distribution download timed out.
+
+Resolution:
+- Exported a verified Gradle distribution and dependency cache from Kali.
+- Configured a portable offline Windows build environment.
+
+The exact network or redirect failure was not established.
+
+### PowerShell Expand-Archive failure
+
+Symptoms:
+- Extraction cleanup failed with a missing LICENSE path.
+
+Resolution:
+- Preserved the failed extraction separately.
+- Extracted the verified ZIP into a fresh directory using tar.exe.
+- Verified Gradle and Java installations.
+
+### Foojay resolver incompatibility
+
+Symptoms:
+- Gradle 9.2.0 failed with a JvmVendorSpec IBM_SEMERU field error.
+
+Resolution:
+- Updated the vendored proxy Foojay resolver from 0.8.0 to 1.0.0.
+- Configured a compatible local JDK 21 installation.
+
+### Missing offline proxy dependencies
+
+Missing dependencies included ktor-client-cio 3.3.1 and
+slf4j-simple 2.0.17.
+
+Resolution:
+- Populated the dependency cache through a successful online build.
+- Verified subsequent offline compilation.
+
+### PowerShell NativeCommandError
+
+Git and Java may write normal progress messages or warnings to stderr.
+Windows PowerShell can represent those messages as NativeCommandError.
+
+Resolution:
+- Allow expected native stderr messages.
+- Check LASTEXITCODE immediately after native commands.
+- Do not mistake progress messages for compilation failures.
+
+### Git LF/CRLF validation failure
+
+Symptoms:
+- git diff --check reported trailing whitespace across .gitignore.
+- Build stopped before compilation.
+
+Resolution:
+- Normalized only .gitignore and .gitattributes to LF.
+- Added explicit Git line-ending attributes.
+- Removed the contradictory generated proxy JAR exception.
+- Preserved the original logger configuration bytes.
+- Avoided repository-wide line-ending normalization.
+
+### Recovery artifact checksum mismatch
+
+Initial findings:
+- All 82 implementation classes matched.
+- Only the embedded proxy differed.
+- Only simplelogger.properties differed inside the proxy.
+- Displayed logger settings were identical.
+
+Resolution:
+- Restored the exact original logger resource bytes.
+- Protected the resource against Git text conversion.
+- Rebuilt the proxy and extension.
+
+Result:
+- Zero differing non-directory archive entries.
+- Complete extension SHA256 identical to the stable release.
+
+The original logger byte discrepancy was isolated to the resource.
+The precise original byte-level difference was not separately recorded.
+
+### Remaining compatibility warnings
+
+- Legacy MCP SSE transport is deprecated.
+- Gradle reports future Gradle 10 compatibility warnings.
+- These warnings did not prevent successful builds.
+
+Future migrations must preserve existing client compatibility.

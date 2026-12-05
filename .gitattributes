@@ -1,0 +1,4 @@
+
+third-party/mcp-proxy/src/main/resources/simplelogger.properties -text
+.gitignore text eol=lf
+.gitattributes text eol=lf
